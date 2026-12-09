@@ -4,20 +4,21 @@ I'm a senior backend engineer working with **Java, Spring Boot, WeChat mini prog
 integration**. I write about adding LLM features to existing Java systems — RAG, tool calling,
 streaming, and the production details that decide whether a demo survives.
 
-## What I'm working on
+## Projects
 
 - **[Java AI Notes](https://zhongjiarong.eu.cc)** — practical tutorials on AI integration
   for Java and Spring Boot.
 - **[spring-boot-rag-pgvector](https://github.com/SakuraObjectNotFound/spring-boot-rag-pgvector)** — a
-  minimal, runnable RAG example with Spring AI and PostgreSQL.
-- More small, focused repos for tool calling and WeChat mini program backends are on the way.
+  Spring AI example with pgvector and JWT-based tenant scope.
+- **[Browser toolbox](https://tool-zhongjiarong.pages.dev)** — [source](https://github.com/SakuraObjectNotFound/toolbox) for JSON, Cron, and JWT tools.
+- **[Browser games](https://home-zhongjiarong.pages.dev)** — [source](https://github.com/SakuraObjectNotFound/home-site) for 2048 and Minesweeper.
 
 ## Writing
 
 - [Add RAG to an Existing Spring Boot App](https://zhongjiarong.eu.cc/blog/spring-ai-rag-existing-spring-boot/)
+- [RAG Evaluation in Spring AI](https://zhongjiarong.eu.cc/blog/evaluate-rag-retrieval-and-answers/)
+- [Tuning pgvector HNSW](https://zhongjiarong.eu.cc/blog/tuning-pgvector-hnsw-recall-latency-storage-cost/)
 - [Streaming LLM Responses with SSE](https://zhongjiarong.eu.cc/blog/streaming-llm-responses-spring-boot-sse/)
-- [Tool Calling in Java](https://zhongjiarong.eu.cc/blog/spring-ai-tool-calling-java/)
-- [Spring AI vs LangChain4j](https://zhongjiarong.eu.cc/blog/spring-ai-vs-langchain4j/)
 
 ## Stack
 
@@ -26,8 +27,8 @@ streaming, and the production details that decide whether a demo survives.
 
 ## 中文
 
-Java / Spring Boot 后端工程师，写 AI 集成、RAG、tool calling 与生产落地。站点：
-[zhongjiarong.eu.cc](https://zhongjiarong.eu.cc)。
+Java / Spring Boot 后端工程师，写 AI 集成、RAG、tool calling 与生产落地。文章、浏览器工具和小游戏都在这里：
+[Java AI Notes](https://zhongjiarong.eu.cc)、[工具箱](https://tool-zhongjiarong.pages.dev)、[小游戏](https://home-zhongjiarong.pages.dev)。
 
 ## Contact
 
