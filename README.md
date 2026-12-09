@@ -24,6 +24,11 @@ streaming, and the production details that decide whether a demo survives.
 `Java` · `Spring Boot` · `Spring AI` · `PostgreSQL` · `pgvector` · `WeChat Mini Program` ·
 `Docker` · `Cloudflare`
 
+## 中文
+
+Java / Spring Boot 后端工程师，写 AI 集成、RAG、tool calling 与生产落地。站点：
+[zhongjiarong.eu.cc](https://zhongjiarong.eu.cc)。
+
 ## Contact
 
 - Site: [zhongjiarong.eu.cc](https://zhongjiarong.eu.cc)
