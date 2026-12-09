@@ -10,7 +10,7 @@ streaming, and the production details that decide whether a demo survives.
   for Java and Spring Boot.
 - **[spring-boot-rag-pgvector](https://github.com/SakuraObjectNotFound/spring-boot-rag-pgvector)** — a
   Spring AI example with pgvector and JWT-based tenant scope.
-- **[Browser toolbox](https://tool-zhongjiarong.pages.dev)** — [source](https://github.com/SakuraObjectNotFound/toolbox) for JSON, Cron, and JWT tools.
+- **[Browser toolbox](https://zhongjiarong.eu.cc/tool/)** — [source](https://github.com/SakuraObjectNotFound/toolbox) for JSON, Cron, JWT, encoding, timestamp, text, UUID/password, regex, and image tools. [Pages preview](https://tool-zhongjiarong.pages.dev/).
 - **[Browser games](https://home-zhongjiarong.pages.dev)** — [source](https://github.com/SakuraObjectNotFound/home-site) for 2048 and Minesweeper.
 
 ## Writing
@@ -28,7 +28,7 @@ streaming, and the production details that decide whether a demo survives.
 ## 中文
 
 Java / Spring Boot 后端工程师，写 AI 集成、RAG、tool calling 与生产落地。文章、浏览器工具和小游戏都在这里：
-[Java AI Notes](https://zhongjiarong.eu.cc)、[工具箱](https://tool-zhongjiarong.pages.dev)、[小游戏](https://home-zhongjiarong.pages.dev)。
+[Java AI Notes](https://zhongjiarong.eu.cc)、[工具箱](https://zhongjiarong.eu.cc/tool/)、[小游戏](https://home-zhongjiarong.pages.dev)。
 
 ## Contact
 
