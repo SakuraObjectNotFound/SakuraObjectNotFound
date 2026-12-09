@@ -1,4 +1,4 @@
-# Hi, I'm ZJR 👋
+# Hi, I'm SakuraObjectNotFound 👋
 
 I'm a senior backend engineer working with **Java, Spring Boot, WeChat mini programs, and AI
 integration**. I write about adding LLM features to existing Java systems — RAG, tool calling,
@@ -32,10 +32,9 @@ Java / Spring Boot 后端工程师，写 AI 集成、RAG、tool calling 与生�
 ## Contact
 
 - Site: [zhongjiarong.eu.cc](https://zhongjiarong.eu.cc)
-- Email: `you@example.com`
+- Email: `objectnotfound6@gmail.com`
 - GitHub: [@SakuraObjectNotFound](https://github.com/SakuraObjectNotFound)
 
 ---
 
-<sub>Replace the email and display name if needed. Keep this profile to one screen; pinned repos
-do the rest.</sub>
+<sub>Keep this profile to one screen; pinned repos do the rest.</sub>
