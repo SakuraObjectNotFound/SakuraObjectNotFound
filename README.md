@@ -1,19 +1,15 @@
 # Hi, I'm SakuraObjectNotFound 👋
 
-I'm a senior backend engineer working with **Java, Spring Boot, WeChat mini programs, and AI
-integration**. I write about adding LLM features to existing Java systems — RAG, tool calling,
-streaming, and the production details that decide whether a demo survives.
+Senior backend engineer working with Java, Spring Boot, and AI integration. I build runnable examples for RAG, pgvector, tool calling, and streamed responses.
 
 ## Projects
 
-- **[Java AI Notes](https://zhongjiarong.eu.cc)** — practical tutorials on AI integration
-  for Java and Spring Boot.
-- **[spring-boot-rag-pgvector](https://github.com/SakuraObjectNotFound/spring-boot-rag-pgvector)** — a
-  Spring AI example with pgvector and JWT-based tenant scope.
-- **[Browser toolbox](https://zhongjiarong.eu.cc/tool/)** — [source](https://github.com/SakuraObjectNotFound/toolbox) for JSON, Cron, JWT, encoding, timestamp, text, UUID/password, regex, and image tools. [Pages preview](https://tool-zhongjiarong.pages.dev/).
-- **[Browser games](https://home-zhongjiarong.pages.dev)** — [source](https://github.com/SakuraObjectNotFound/home-site) for 2048 and Minesweeper.
+- **[Java AI Notes](https://zhongjiarong.eu.cc)** — bilingual tutorials and runnable demos for Spring AI, retrieval, pgvector, and SSE. [Source](https://github.com/SakuraObjectNotFound/java-ai-notes)
+- **[Spring Boot RAG + pgvector](https://github.com/SakuraObjectNotFound/spring-boot-rag-pgvector)** — a RAG API example with PostgreSQL vector search and JWT tenant claims.
+- **[Browser toolbox](https://tool.zhongjiarong.eu.cc)** — browser tools for JSON, Cron, JWT, encoding, timestamps, text, UUIDs, passwords, regex, and images. [Source](https://github.com/SakuraObjectNotFound/toolbox)
+- **[Browser games](https://home.zhongjiarong.eu.cc)** — 2048 and Minesweeper. [Source](https://github.com/SakuraObjectNotFound/home-site)
 
-## Writing
+## Selected writing
 
 - [Add RAG to an Existing Spring Boot App](https://zhongjiarong.eu.cc/blog/spring-ai-rag-existing-spring-boot/)
 - [RAG Evaluation in Spring AI](https://zhongjiarong.eu.cc/blog/evaluate-rag-retrieval-and-answers/)
@@ -22,20 +18,12 @@ streaming, and the production details that decide whether a demo survives.
 
 ## Stack
 
-`Java` · `Spring Boot` · `Spring AI` · `PostgreSQL` · `pgvector` · `WeChat Mini Program` ·
-`Docker` · `Cloudflare`
+`Java` · `Spring Boot` · `Spring AI` · `PostgreSQL` · `pgvector` · `WeChat Mini Programs` · `Docker` · `Cloudflare`
 
 ## 中文
 
-Java / Spring Boot 后端工程师，写 AI 集成、RAG、tool calling 与生产落地。文章、浏览器工具和小游戏都在这里：
-[Java AI Notes](https://zhongjiarong.eu.cc)、[工具箱](https://zhongjiarong.eu.cc/tool/)、[小游戏](https://home-zhongjiarong.pages.dev)。
+Java / Spring Boot 后端工程师，实践 AI 集成与 RAG，围绕 pgvector、检索评估、工具调用和 SSE 编写教程与可运行示例。项目包括 Java AI Notes、Spring Boot RAG 示例、浏览器工具箱和 2048 / 扫雷小游戏。
 
 ## Contact
 
-- Site: [zhongjiarong.eu.cc](https://zhongjiarong.eu.cc)
-- Email: `objectnotfound6@gmail.com`
-- GitHub: [@SakuraObjectNotFound](https://github.com/SakuraObjectNotFound)
-
----
-
-<sub>Keep this profile to one screen; pinned repos do the rest.</sub>
+[Website](https://zhongjiarong.eu.cc) · [Email](mailto:objectnotfound6@gmail.com) · [GitHub](https://github.com/SakuraObjectNotFound)
