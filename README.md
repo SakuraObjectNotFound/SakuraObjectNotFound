@@ -4,17 +4,17 @@ Senior backend engineer working with Java, Spring Boot, and AI integration. I bu
 
 ## Projects
 
-- **[Java AI Notes](https://zhongjiarong.eu.cc)** — bilingual tutorials and runnable demos for Spring AI, retrieval, pgvector, and SSE. [Source](https://github.com/SakuraObjectNotFound/sakura-site)
+- **[Java AI Notes](https://sakura-site-5it.pages.dev)** — bilingual tutorials and runnable demos for Spring AI, retrieval, pgvector, and SSE. [Source](https://github.com/SakuraObjectNotFound/sakura-site)
 - **[Spring Boot RAG + pgvector](https://github.com/SakuraObjectNotFound/spring-boot-rag-pgvector)** — a RAG API example with PostgreSQL vector search and JWT tenant claims.
 - **[Browser toolbox](https://tool.zhongjiarong.eu.cc)** — browser tools for JSON, Cron, JWT, encoding, timestamps, text, UUIDs, passwords, regex, and images. [Source](https://github.com/SakuraObjectNotFound/toolbox)
 - **[Browser games](https://home.zhongjiarong.eu.cc)** — 2048 and Minesweeper. [Source](https://github.com/SakuraObjectNotFound/home-site)
 
 ## Selected writing
 
-- [Add RAG to an Existing Spring Boot App](https://zhongjiarong.eu.cc/blog/spring-ai-rag-existing-spring-boot/)
-- [RAG Evaluation in Spring AI](https://zhongjiarong.eu.cc/blog/evaluate-rag-retrieval-and-answers/)
-- [Tuning pgvector HNSW](https://zhongjiarong.eu.cc/blog/tuning-pgvector-hnsw-recall-latency-storage-cost/)
-- [Streaming LLM Responses with SSE](https://zhongjiarong.eu.cc/blog/streaming-llm-responses-spring-boot-sse/)
+- [Add RAG to an Existing Spring Boot App](https://sakura-site-5it.pages.dev/blog/spring-ai-rag-existing-spring-boot/)
+- [RAG Evaluation in Spring AI](https://sakura-site-5it.pages.dev/blog/evaluate-rag-retrieval-and-answers/)
+- [Tuning pgvector HNSW](https://sakura-site-5it.pages.dev/blog/tuning-pgvector-hnsw-recall-latency-storage-cost/)
+- [Streaming LLM Responses with SSE](https://sakura-site-5it.pages.dev/blog/streaming-llm-responses-spring-boot-sse/)
 
 ## Stack
 
@@ -26,4 +26,4 @@ Java / Spring Boot 后端工程师，实践 AI 集成与 RAG，围绕 pgvector�
 
 ## Contact
 
-[Website](https://zhongjiarong.eu.cc) · [Email](mailto:objectnotfound6@gmail.com) · [GitHub](https://github.com/SakuraObjectNotFound)
+[Website](https://sakura-site-5it.pages.dev) · [Email](mailto:objectnotfound6@gmail.com) · [GitHub](https://github.com/SakuraObjectNotFound)
