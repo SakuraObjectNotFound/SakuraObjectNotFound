@@ -7,7 +7,7 @@ Senior backend engineer working with Java, Spring Boot, and AI integration. I bu
 - **[Java AI Notes](https://sakura-site-5it.pages.dev)** — bilingual tutorials and runnable demos for Spring AI, retrieval, pgvector, and SSE. [Source](https://github.com/SakuraObjectNotFound/sakura-site)
 - **[Spring Boot RAG + pgvector](https://github.com/SakuraObjectNotFound/spring-boot-rag-pgvector)** — a RAG API example with PostgreSQL vector search and JWT tenant claims.
 - **[Browser toolbox](https://sakura-site-5it.pages.dev/tool/)** — browser tools for JSON, Cron, JWT, encoding, timestamps, text, UUIDs, passwords, regex, and images.
-- **[Browser games](https://sakura-site-5it.pages.dev/play/)** — 2048 and Minesweeper.
+- **[Sakura Arcade](https://sakura-site-5it.pages.dev/play/)** — 32 browser games across puzzle, memory, reaction, arcade, and tabletop categories.
 
 ## Selected writing
 
@@ -22,7 +22,7 @@ Senior backend engineer working with Java, Spring Boot, and AI integration. I bu
 
 ## 中文
 
-Java / Spring Boot 后端工程师，实践 AI 集成与 RAG，围绕 pgvector、检索评估、工具调用和 SSE 编写教程与可运行示例。项目包括 Java AI Notes、Spring Boot RAG 示例、浏览器工具箱和 2048 / 扫雷小游戏。
+Java / Spring Boot 后端工程师，实践 AI 集成与 RAG，围绕 pgvector、检索评估、工具调用和 SSE 编写教程与可运行示例。Sakura 主站提供中英文教程、阅读室、工具箱和游戏厅。
 
 ## Contact
 
