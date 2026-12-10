@@ -6,8 +6,8 @@ Senior backend engineer working with Java, Spring Boot, and AI integration. I bu
 
 - **[Java AI Notes](https://sakura-site-5it.pages.dev)** — bilingual tutorials and runnable demos for Spring AI, retrieval, pgvector, and SSE. [Source](https://github.com/SakuraObjectNotFound/sakura-site)
 - **[Spring Boot RAG + pgvector](https://github.com/SakuraObjectNotFound/spring-boot-rag-pgvector)** — a RAG API example with PostgreSQL vector search and JWT tenant claims.
-- **[Browser toolbox](https://tool.zhongjiarong.eu.cc)** — browser tools for JSON, Cron, JWT, encoding, timestamps, text, UUIDs, passwords, regex, and images. [Source](https://github.com/SakuraObjectNotFound/toolbox)
-- **[Browser games](https://home.zhongjiarong.eu.cc)** — 2048 and Minesweeper. [Source](https://github.com/SakuraObjectNotFound/home-site)
+- **[Browser toolbox](https://sakura-site-5it.pages.dev/tool/)** — browser tools for JSON, Cron, JWT, encoding, timestamps, text, UUIDs, passwords, regex, and images.
+- **[Browser games](https://sakura-site-5it.pages.dev/play/)** — 2048 and Minesweeper.
 
 ## Selected writing
 
