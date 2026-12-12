@@ -2,19 +2,20 @@
 
 Senior backend engineer working with Java, Spring Boot, and AI integration. I build runnable examples for RAG, pgvector, tool calling, and streamed responses.
 
-## Projects
+## Projects and reading
 
-- **[Java AI Notes](https://sakura-site.objectnotfound6.workers.dev)** — bilingual tutorials and runnable demos for Spring AI, retrieval, pgvector, and SSE. [Source](https://github.com/SakuraObjectNotFound/sakura-site)
+- **[Sakura Site](https://zhongjiarong.eu.cc)** — the home of my Java tutorials, AI Desk and bilingual Reading Room. The repository also contains the forum service and reading profiles. [Source](https://github.com/SakuraObjectNotFound/sakura-site)
 - **[Spring Boot RAG + pgvector](https://github.com/SakuraObjectNotFound/spring-boot-rag-pgvector)** — a RAG API example with PostgreSQL vector search and JWT tenant claims.
-- **[Browser toolbox](https://sakura-site.objectnotfound6.workers.dev/tool/)** — browser tools for JSON, Cron, JWT, encoding, timestamps, text, UUIDs, passwords, regex, and images.
-- **[Sakura Arcade](https://sakura-site.objectnotfound6.workers.dev/play/)** — 32 browser games across puzzle, memory, reaction, arcade, and tabletop categories.
+- **[AI Desk](https://zhongjiarong.eu.cc/ai/)** — dated research notes, a glossary and browser-based practice. [Reading Room](https://zhongjiarong.eu.cc/reading/) pairs English and Chinese editions of essays, fiction and fables.
+- **[Browser toolbox](https://zhongjiarong.eu.cc/tool/)** — browser tools for JSON, Cron, JWT, encoding, timestamps, text, UUIDs, passwords, regex, and images.
+- **[Sakura Arcade](https://zhongjiarong.eu.cc/play/)** — 32 browser games across puzzle, memory, reaction, arcade, and tabletop categories.
 
 ## Selected writing
 
-- [Add RAG to an Existing Spring Boot App](https://sakura-site.objectnotfound6.workers.dev/blog/spring-ai-rag-existing-spring-boot/)
-- [RAG Evaluation in Spring AI](https://sakura-site.objectnotfound6.workers.dev/blog/evaluate-rag-retrieval-and-answers/)
-- [Tuning pgvector HNSW](https://sakura-site.objectnotfound6.workers.dev/blog/tuning-pgvector-hnsw-recall-latency-storage-cost/)
-- [Streaming LLM Responses with SSE](https://sakura-site.objectnotfound6.workers.dev/blog/streaming-llm-responses-spring-boot-sse/)
+- [Add RAG to an Existing Spring Boot App](https://zhongjiarong.eu.cc/blog/spring-ai-rag-existing-spring-boot/)
+- [RAG Evaluation in Spring AI](https://zhongjiarong.eu.cc/blog/evaluate-rag-retrieval-and-answers/)
+- [Tuning pgvector HNSW](https://zhongjiarong.eu.cc/blog/tuning-pgvector-hnsw-recall-latency-storage-cost/)
+- [Streaming LLM Responses with SSE](https://zhongjiarong.eu.cc/blog/streaming-llm-responses-spring-boot-sse/)
 
 ## Stack
 
@@ -22,8 +23,8 @@ Senior backend engineer working with Java, Spring Boot, and AI integration. I bu
 
 ## 中文
 
-Java / Spring Boot 后端工程师，实践 AI 集成与 RAG，围绕 pgvector、检索评估、工具调用和 SSE 编写教程与可运行示例。Sakura 主站提供中英文教程、阅读室、工具箱和游戏厅。
+Java / Spring Boot 后端工程师，实践 AI 集成与 RAG，围绕 pgvector、检索评估、工具调用和 SSE 编写教程与可运行示例。主站收录技术文章、AI 专栏和双语阅读室，也提供论坛、工具箱与游戏厅。配套的 Spring Boot RAG 示例独立维护，便于单独运行。
 
 ## Contact
 
-[Website](https://sakura-site.objectnotfound6.workers.dev) · [Email](mailto:objectnotfound6@gmail.com) · [GitHub](https://github.com/SakuraObjectNotFound)
+[Website](https://zhongjiarong.eu.cc) · [Email](mailto:objectnotfound6@gmail.com) · [GitHub](https://github.com/SakuraObjectNotFound)
