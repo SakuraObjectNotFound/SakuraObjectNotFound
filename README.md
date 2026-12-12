@@ -4,20 +4,20 @@ Senior backend engineer working with Java, Spring Boot, and AI integration. I bu
 
 ## Projects and reading
 
-- **[objectnotfound](https://zhongjiarong.eu.cc)** — the home of my Java tutorials, AI Desk and bilingual Reading Room. The repository also contains the forum service and reading profiles. [Source](https://github.com/SakuraObjectNotFound/sakura-site)
+- **[objectnotfound](https://objectnotfound.top)** — the home of my Java tutorials, AI Desk and bilingual Reading Room. The repository also contains the forum service and reading profiles. [Source](https://github.com/SakuraObjectNotFound/sakura-site)
 - **[Spring Boot RAG + pgvector](https://github.com/SakuraObjectNotFound/spring-boot-rag-pgvector)** — a RAG API example with PostgreSQL vector search and JWT tenant claims.
-- **[AI Desk](https://zhongjiarong.eu.cc/ai/)** — dated research notes, a glossary and browser-based practice. [Reading Room](https://zhongjiarong.eu.cc/reading/) pairs English and Chinese editions of essays, fiction and fables.
-- **[Browser toolbox](https://zhongjiarong.eu.cc/tool/)** — browser tools for JSON, Cron, JWT, encoding, timestamps, text, UUIDs, passwords, regex, and images.
-- **[Browser games](https://zhongjiarong.eu.cc/play/)** — 32 browser games across puzzle, memory, reaction, arcade, and tabletop categories.
+- **[AI Desk](https://objectnotfound.top/ai/)** — dated research notes, a glossary and browser-based practice. [Reading Room](https://objectnotfound.top/reading/) pairs English and Chinese editions of essays, fiction and fables.
+- **[Browser toolbox](https://objectnotfound.top/tool/)** — browser tools for JSON, Cron, JWT, encoding, timestamps, text, UUIDs, passwords, regex, and images.
+- **[Browser games](https://objectnotfound.top/play/)** — 32 browser games across puzzle, memory, reaction, arcade, and tabletop categories.
 
 ## Selected writing
 
-- [Which addition turned the byte counter negative?](https://zhongjiarong.eu.cc/blog/field-notes-java-api/) · [中文版](https://zhongjiarong.eu.cc/zh/blog/field-notes-java-api/)
-- [Why do all three probabilities change when one score moves?](https://zhongjiarong.eu.cc/blog/field-notes-ai-onnx/) · [中文版](https://zhongjiarong.eu.cc/zh/blog/field-notes-ai-onnx/)
-- [Add RAG to an Existing Spring Boot App](https://zhongjiarong.eu.cc/blog/spring-ai-rag-existing-spring-boot/)
-- [RAG Evaluation in Spring AI](https://zhongjiarong.eu.cc/blog/evaluate-rag-retrieval-and-answers/)
-- [Tuning pgvector HNSW](https://zhongjiarong.eu.cc/blog/tuning-pgvector-hnsw-recall-latency-storage-cost/)
-- [Streaming LLM Responses with SSE](https://zhongjiarong.eu.cc/blog/streaming-llm-responses-spring-boot-sse/)
+- [Which addition turned the byte counter negative?](https://objectnotfound.top/blog/field-notes-java-api/) · [中文版](https://objectnotfound.top/zh/blog/field-notes-java-api/)
+- [Why do all three probabilities change when one score moves?](https://objectnotfound.top/blog/field-notes-ai-onnx/) · [中文版](https://objectnotfound.top/zh/blog/field-notes-ai-onnx/)
+- [Add RAG to an Existing Spring Boot App](https://objectnotfound.top/blog/spring-ai-rag-existing-spring-boot/)
+- [RAG Evaluation in Spring AI](https://objectnotfound.top/blog/evaluate-rag-retrieval-and-answers/)
+- [Tuning pgvector HNSW](https://objectnotfound.top/blog/tuning-pgvector-hnsw-recall-latency-storage-cost/)
+- [Streaming LLM Responses with SSE](https://objectnotfound.top/blog/streaming-llm-responses-spring-boot-sse/)
 
 ## Stack
 
@@ -29,4 +29,4 @@ Java / Spring Boot 后端工程师，实践 AI 集成与 RAG，围绕 pgvector�
 
 ## Contact
 
-[Website](https://zhongjiarong.eu.cc) · [Email](mailto:objectnotfound6@gmail.com) · [GitHub](https://github.com/SakuraObjectNotFound)
+[Website](https://objectnotfound.top) · [Email](mailto:objectnotfound6@gmail.com) · [GitHub](https://github.com/SakuraObjectNotFound)
