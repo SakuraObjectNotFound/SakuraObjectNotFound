@@ -1,17 +1,19 @@
-# Hi, I'm SakuraObjectNotFound 👋
+# Hi, I'm objectnotfound 👋
 
 Senior backend engineer working with Java, Spring Boot, and AI integration. I build runnable examples for RAG, pgvector, tool calling, and streamed responses.
 
 ## Projects and reading
 
-- **[Sakura Site](https://zhongjiarong.eu.cc)** — the home of my Java tutorials, AI Desk and bilingual Reading Room. The repository also contains the forum service and reading profiles. [Source](https://github.com/SakuraObjectNotFound/sakura-site)
+- **[objectnotfound](https://zhongjiarong.eu.cc)** — the home of my Java tutorials, AI Desk and bilingual Reading Room. The repository also contains the forum service and reading profiles. [Source](https://github.com/SakuraObjectNotFound/sakura-site)
 - **[Spring Boot RAG + pgvector](https://github.com/SakuraObjectNotFound/spring-boot-rag-pgvector)** — a RAG API example with PostgreSQL vector search and JWT tenant claims.
 - **[AI Desk](https://zhongjiarong.eu.cc/ai/)** — dated research notes, a glossary and browser-based practice. [Reading Room](https://zhongjiarong.eu.cc/reading/) pairs English and Chinese editions of essays, fiction and fables.
 - **[Browser toolbox](https://zhongjiarong.eu.cc/tool/)** — browser tools for JSON, Cron, JWT, encoding, timestamps, text, UUIDs, passwords, regex, and images.
-- **[Sakura Arcade](https://zhongjiarong.eu.cc/play/)** — 32 browser games across puzzle, memory, reaction, arcade, and tabletop categories.
+- **[Browser games](https://zhongjiarong.eu.cc/play/)** — 32 browser games across puzzle, memory, reaction, arcade, and tabletop categories.
 
 ## Selected writing
 
+- [Which addition turned the byte counter negative?](https://zhongjiarong.eu.cc/blog/field-notes-java-api/) · [中文版](https://zhongjiarong.eu.cc/zh/blog/field-notes-java-api/)
+- [Why do all three probabilities change when one score moves?](https://zhongjiarong.eu.cc/blog/field-notes-ai-onnx/) · [中文版](https://zhongjiarong.eu.cc/zh/blog/field-notes-ai-onnx/)
 - [Add RAG to an Existing Spring Boot App](https://zhongjiarong.eu.cc/blog/spring-ai-rag-existing-spring-boot/)
 - [RAG Evaluation in Spring AI](https://zhongjiarong.eu.cc/blog/evaluate-rag-retrieval-and-answers/)
 - [Tuning pgvector HNSW](https://zhongjiarong.eu.cc/blog/tuning-pgvector-hnsw-recall-latency-storage-cost/)
